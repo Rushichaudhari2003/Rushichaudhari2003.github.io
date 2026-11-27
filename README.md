@@ -27,6 +27,25 @@ I enjoy working with datasets, identifying patterns, and presenting insights in 
 
 ## Featured Projects
 
+### 1. E-Commerce Sales & Customer Analytics Dashboard
+
+**Tools:** Python, Pandas, SQL, PostgreSQL, Power BI
+
+- Designed an end-to-end analytics pipeline from raw data through Python/Pandas cleaning and a PostgreSQL warehouse to Power BI.
+- Built ETL steps for data validation, deduplication, and transformation.
+- Used SQL joins, CTEs, and window functions for trend, cohort, and customer-segment analysis.
+- Created an interactive Power BI dashboard with KPIs, sales trends, regional performance, and top products.
+
+### 2. Loan Default & Banking Risk Analytics Dashboard
+
+**Tools:** Python, SQL, Excel, Power BI
+
+- Analysed loan application and repayment data to identify default drivers across income, credit history, loan amount, tenure, and employment segments.
+- Cleaned and transformed banking data with Python and SQL.
+- Calculated default rate, approval rate, NPA ratio, and average loan size.
+- Built an interactive Power BI dashboard for loan portfolio performance, risk segmentation, and branch- and region-wise trends.
+
+
 ### 1. Sales Analysis Dashboard
 
 Analyzed sales data to understand revenue, profitability, product performance, and business trends.
