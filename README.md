@@ -46,7 +46,7 @@ I enjoy working with datasets, identifying patterns, and presenting insights in 
 - Built an interactive Power BI dashboard for loan portfolio performance, risk segmentation, and branch- and region-wise trends.
 
 
-### 1. Sales Analysis Dashboard
+### 3. Sales Analysis Dashboard
 
 Analyzed sales data to understand revenue, profitability, product performance, and business trends.
 
@@ -59,7 +59,7 @@ Analyzed sales data to understand revenue, profitability, product performance, a
 
 **Tools:** SQL, Power BI, Excel, DAX *(update this list to match the tools actually used in your project)*
 
-### 2. Financial Sales Dashboard
+### 4. Financial Sales Dashboard
 
 Created a Power BI dashboard to explore financial sales performance and present key metrics in an interactive format.
 
@@ -72,7 +72,7 @@ Created a Power BI dashboard to explore financial sales performance and present 
 
 **Tools:** Power BI, Power Query, DAX, Excel
 
-### 3. Dynamic Route Rationalization Model Using AI/ML
+### 5. Dynamic Route Rationalization Model Using AI/ML
 
 Final-year academic project focused on finding suitable routes using contextual information such as traffic, weather, and holidays.
 
